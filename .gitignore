@@ -30,7 +30,8 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 /.mvn/
 /mvnw
 /mvnw.cmd
+config.bat
+node_modules
